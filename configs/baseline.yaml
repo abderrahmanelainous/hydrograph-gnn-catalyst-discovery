@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "train_samples": 200000,
+  "val_samples_during_training": 20000,
+  "batch_size": 8,
+  "num_epochs": 15,
+  "learning_rate": 0.0005,
+  "weight_decay": 1e-05,
+  "energy_weight": 1.0,
+  "force_weight": 1.0,
+  "energy_mean": -0.7555769030912916,
+  "energy_std": 2.887362676778978,
+  "model_config": {
+    "max_z": 100,
+    "hidden_dim": 192,
+    "num_layers": 5,
+    "num_rbf": 48,
+    "cutoff": 7.0,
+    "predict_forces": true
+  }
+}

@@ -1,0 +1,10 @@
+seed: 42
+epochs: 24
+learning_rate: 0.002
+force_weight: 0.3
+model:
+  width: 32
+  depth: 2
+  basis: 24
+  cutoff: 4.5
+
